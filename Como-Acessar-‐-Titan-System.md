@@ -21,3 +21,11 @@ telefone: (47) 99621-3534
     - swagger dev
         
         http://localhost:8782/titan/prontuario/core/swagger-ui/index.html
+- **Auth-Core-UI URls**
+    - prod
+        
+        http://angular-github-actions-amazon-s3-v1.s3-website-sa-east-1.amazonaws.com/login
+        
+    - dev
+        
+        rode no terminal npm i && ng s --o, assim ele vai abrir uma instancia web
