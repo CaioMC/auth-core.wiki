@@ -1,4 +1,4 @@
-- Você poderia ter acesso a esta documentação de uma forma mais ilustrativa pelo NOTION: https://fog-germanium-bf4.notion.site/10383144da5f44a994f968761faf5da1?v=b4f90c419f314b63abba148b04893a4b
+- Você podera ter acesso a esta documentação de uma forma mais ilustrativa pelo NOTION: https://fog-germanium-bf4.notion.site/10383144da5f44a994f968761faf5da1?v=b4f90c419f314b63abba148b04893a4b
 
 ## Tecnologias & Patterns
 - Java 17
