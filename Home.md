@@ -21,6 +21,11 @@
 - Projetion Interface
 - QueryMethod
 
+### Infraestrutura
+- EC2 (Back-End)
+- S3 (Front-End)
+- RDS (Database)
+
 ### Repositórios
 
 - **auth-core:** https://github.com/CaioMC/auth-core
