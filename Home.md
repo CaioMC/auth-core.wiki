@@ -21,6 +21,6 @@
 
 ### Repositórios
 
-- https://github.com/CaioMC/auth-core
-- https://github.com/CaioMC/prontuario-core
-- https://github.com/CaioMC/auth-core-ui
+- **auth-core:** https://github.com/CaioMC/auth-core
+- **prontuario-core:** https://github.com/CaioMC/prontuario-core
+- **auth-core-ui:** https://github.com/CaioMC/auth-core-ui
